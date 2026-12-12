@@ -1,6 +1,6 @@
 # 쇼핑몰 단골 찾기
 
-[실행 결과와 차트 6종](notebooks/analysis_report.ipynb) · [분석 코드](src/pipeline.py) · [검증 코드](tests/test_pipeline.py)
+[시각화 6종](figures/README.md) · [데이터 설명](data/README.md) · [원본 Excel](data/raw/online-retail.xlsx) · [분석 노트북](notebooks/analysis_report.ipynb) · [분석 코드](src/pipeline.py) · [검증 코드](tests/test_pipeline.py)
 
 2010년 12월 1일부터 2011년 12월 9일까지 영국 온라인 상점의 구매 기록을 분석했다. **최근까지 자주 산 VIP 642명이 식별 가능한 고객의 총상품 구매액 중 60.96%를 차지했다.** 반면 34번 주문했어도 마지막 구매가 372일 전인 고객도 있었다. 주문 횟수와 마지막 구매일을 함께 살피는 이유다.
 
